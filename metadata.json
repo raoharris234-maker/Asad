@@ -1,0 +1,8 @@
+{
+  "name": "Pulse Dodge",
+  "description": "A fast-paced neon 2D arcade dodge game with Overdrive waves, combo multipliers, power-ups, and synthesized Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
